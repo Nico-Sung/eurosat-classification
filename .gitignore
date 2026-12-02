@@ -1,0 +1,14 @@
+# Dataset (téléchargé automatiquement par torchvision)
+data/
+
+# Poids des modèles (trop lourds, regénérés par les notebooks)
+checkpoints/
+*.pth
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
